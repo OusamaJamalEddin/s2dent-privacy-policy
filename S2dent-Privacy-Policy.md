@@ -1,13 +1,13 @@
 # Privacy Policy - S2dent: Student Wallet
 
-**Effective Date:** [Insert Date]
-**Last Updated:** [Insert Date]
+**Effective Date:** June 12, 2026
+**Last Updated:** June 12, 2026
 
 ---
 
 ## 1. Introduction
 
-This Privacy Policy describes how **S2dent — Student Wallet** ("S2dent," the "App," "we," "us," or "our") collects, uses, stores, and protects your personal information when you use our mobile application.
+This Privacy Policy describes how **S2dent**  collects, uses, stores, and protects your personal information when you use our mobile application.
 
 S2dent is a blockchain-based student identity wallet that allows university students to store their academic credentials (such as diplomas and certificates) and share them with verifiers by generating QR codes. The App is intended for use by university students and academic institutions.
 
@@ -156,4 +156,4 @@ If you have any questions, concerns, or requests regarding this Privacy Policy o
 
 ---
 
-*This document is provided as a general template and does not constitute legal advice. We recommend that you have this Privacy Policy reviewed by a qualified legal professional to ensure compliance with the laws applicable to your jurisdiction and to the regions in which your users are located (for example, the GDPR in the European Union or the CCPA in California).*
+
