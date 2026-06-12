@@ -1,4 +1,4 @@
-# Privacy Policy — S2dent: Student Wallet
+# Privacy Policy - S2dent: Student Wallet
 
 **Effective Date:** [Insert Date]
 **Last Updated:** [Insert Date]
